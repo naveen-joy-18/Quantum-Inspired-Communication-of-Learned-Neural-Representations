@@ -1,0 +1,10 @@
+Epoch 1/10 - Train Loss: 0.2480, Val Loss: 0.1068, Acc: 0.9715, AUC: 0.9671, Prec: 0.9899, Rec: 0.8449, Spec: 0.9982
+Epoch 2/10 - Train Loss: 0.1004, Val Loss: 0.0948, Acc: 0.9724, AUC: 0.9771, Prec: 0.9971, Rec: 0.8437, Spec: 0.9995
+Epoch 3/10 - Train Loss: 0.0927, Val Loss: 0.0898, Acc: 0.9732, AUC: 0.9787, Prec: 0.9849, Rec: 0.8594, Spec: 0.9972
+Epoch 4/10 - Train Loss: 0.0882, Val Loss: 0.0825, Acc: 0.9735, AUC: 0.9853, Prec: 0.9919, Rec: 0.8549, Spec: 0.9985
+Epoch 5/10 - Train Loss: 0.0830, Val Loss: 0.0796, Acc: 0.9738, AUC: 0.9866, Prec: 0.9827, Rec: 0.8646, Spec: 0.9968
+Epoch 6/10 - Train Loss: 0.0805, Val Loss: 0.0782, Acc: 0.9744, AUC: 0.9874, Prec: 0.9829, Rec: 0.8679, Spec: 0.9968
+Epoch 7/10 - Train Loss: 0.0793, Val Loss: 0.0776, Acc: 0.9747, AUC: 0.9878, Prec: 0.9875, Rec: 0.8655, Spec: 0.9977
+Epoch 8/10 - Train Loss: 0.0784, Val Loss: 0.0765, Acc: 0.9750, AUC: 0.9882, Prec: 0.9769, Rec: 0.8774, Spec: 0.9956
+Epoch 9/10 - Train Loss: 0.0774, Val Loss: 0.0761, Acc: 0.9751, AUC: 0.9882, Prec: 0.9739, Rec: 0.8807, Spec: 0.9950
+Epoch 10/10 - Train Loss: 0.0765, Val Loss: 0.0754, Acc: 0.9754, AUC: 0.9885, Prec: 0.9835, Rec: 0.8734, Spec: 0.9969

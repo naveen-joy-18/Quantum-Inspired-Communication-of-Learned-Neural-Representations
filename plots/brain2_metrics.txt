@@ -1,0 +1,5 @@
+Accuracy: 0.9756
+Auc: 0.9885
+Precision: 0.9828
+Recall: 0.8717
+Specificity: 0.9969
